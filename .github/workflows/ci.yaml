@@ -102,7 +102,7 @@ jobs:
         run: rustup toolchain install stable --component llvm-tools-preview
       - uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 # v2.90.5
         with:
-          tool: cargo-llvm-cov@0.8.7
+          tool: cargo-llvm-cov@0.9.4
           fallback: none
       - name: Generate code coverage
         run: cargo llvm-cov --all-features --workspace --exclude xtask --lcov --output-path lcov.info
