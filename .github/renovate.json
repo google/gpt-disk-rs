@@ -3,7 +3,7 @@
   "extends": [
     "config:recommended"
   ],
-  "rangeStrategy": "update-lockfile",
+  "rangeStrategy": "replace",
   "automerge": true,
   "lockFileMaintenance": {
     "enabled": true
